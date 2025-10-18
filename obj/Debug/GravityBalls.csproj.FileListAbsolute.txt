@@ -1,0 +1,9 @@
+C:\Users\User\Documents\Шевелев Андрей\GravityBalls C#-9\bin\Debug\GravityBalls.exe.config
+C:\Users\User\Documents\Шевелев Андрей\GravityBalls C#-9\bin\Debug\GravityBalls.exe
+C:\Users\User\Documents\Шевелев Андрей\GravityBalls C#-9\bin\Debug\GravityBalls.pdb
+C:\Users\User\Documents\Шевелев Андрей\GravityBalls C#-9\obj\Debug\GravityBalls.csproj.AssemblyReference.cache
+C:\Users\User\Documents\Шевелев Андрей\GravityBalls C#-9\obj\Debug\GravityBalls.csproj.CoreCompileInputs.cache
+C:\Users\User\Documents\Шевелев Андрей\GravityBalls C#-9\obj\Debug\GravityBalls.exe
+C:\Users\User\Documents\Шевелев Андрей\GravityBalls C#-9\obj\Debug\GravityBalls.pdb
+C:\Users\User\Documents\Шевелев Андрей\GravityBalls C#-9\obj\Debug\GravityBalls.BallsForm.resources
+C:\Users\User\Documents\Шевелев Андрей\GravityBalls C#-9\obj\Debug\GravityBalls.csproj.GenerateResource.cache
